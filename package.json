@@ -1,0 +1,12 @@
+{
+  "name": "perini-burger",
+  "version": "1.0.0",
+  "description": "Site Perini Burger com checkout integrado e pagamento PIX",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'No build required'"
+  },
+  "keywords": ["burger", "food", "pix", "checkout"],
+  "author": "",
+  "license": "ISC"
+}
